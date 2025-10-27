@@ -39,12 +39,12 @@ int Zad_4_2(int A[][2], int n, int& ost_h, int& ost_s)
     return maks_dl;
 }
 
-// zad.4.3 – na razie pusty szkielet, dopisz własną logikę
+// zad.4.3 – na razie pusty szkielet
 int Zad_4_3(int A[][2], int n, int& h, int& s)
 {
     h = 0;
     s = 0;
-    // TODO: dopisz obliczenia
+    // ???
     return 0;
 }
 
@@ -52,8 +52,6 @@ int main()
 {
     ifstream we("prostokaty_przyklad.txt");
     ofstream wy("wyniki4.txt");
-    if (!we) { cerr << "Nie mogę otworzyć pliku wejściowego\n"; return 1; }
-    if (!wy) { cerr << "Nie mogę otworzyć pliku wyjściowego\n"; return 1; }
 
     const int n = 20;              // MUSI być stałe!
     int p_min, p_max, dl_ciagu, s, h;
